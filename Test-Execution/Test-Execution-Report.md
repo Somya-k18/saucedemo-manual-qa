@@ -121,8 +121,7 @@ Evidence captured during testing is stored in the following repository directori
 - `Evidence/BUG-002/`
 - `Evidence/BUG-003/`
 - `Evidence/BUG-004/`
-- `Evidence/BUG-005/`
-- `Evidence/Responsive-Compatibility/` — responsive screenshots captured for the tested scenarios and viewports.
+- `Evidence/Responsive-Compatibility/` — responsive screenshots, including evidence supporting BUG-005, BUG-006, and BUG-007.
 
 The responsive compatibility evidence should be traceable to the corresponding RC scenario IDs and viewport sizes. Defect reports and test matrices should identify the exact supporting screenshot filenames.
 

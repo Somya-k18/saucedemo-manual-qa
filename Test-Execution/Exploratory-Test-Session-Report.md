@@ -240,7 +240,7 @@ The application accepted the single-space Postal Code and allowed navigation to 
 
 **Evidence:**
 
-- `Evidence/BUG-004/BUG-004-04-Order-PDF-Blank-Postal-Code.png`
+- `Evidence/BUG-004/BUG-004-03-Order-PDF-Blank-Postal-Code.png`
 
 ### Check 7 — Cart and Checkout Consistency After Changes
 
