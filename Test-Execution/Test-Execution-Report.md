@@ -30,11 +30,11 @@ This report presents phase-specific results separately. The execution totals rep
 | Result | Count |
 |---|---:|
 | Total Test Cases | 39 |
-| Passed | 36 |
-| Failed | 3 |
+| Passed | 35 |
+| Failed | 4 |
 | Blocked | 0 |
 | Not Executed | 0 |
-| **Pass Rate** | **92.3%** |
+| **Pass Rate** | **89.7%** |
 
 The pass rate is calculated for the Phase 1 functional suite only.
 
@@ -45,10 +45,10 @@ The pass rate is calculated for the Phase 1 functional suite only.
 | Authentication | 7 | 7 | 0 |
 | Products | 8 | 8 | 0 |
 | Cart | 7 | 7 | 0 |
-| Checkout | 7 | 7 | 0 |
+| Checkout | 8 | 7 | 1 |
 | Navigation & Session | 6 | 4 | 2 |
-| Dynamic Catalog | 4 | 3 | 1 |
-| **Total** | **39** | **36** | **3** |
+| Dynamic Catalog | 3 | 2 | 1 |
+| **Total** | **39** | **35** | **4** |
 
 ## 5. Phase 1 — Failed Test Cases
 
@@ -84,6 +84,17 @@ Further testing also confirmed that when Reset App State was selected from the c
 The Dynamic Catalog Lazy Load section continuously generated duplicate product entries while scrolling.
 
 **Defect Report:** `Bug-Reports/BUG-002.md`
+
+---
+
+### TC-CHK-008 — Whitespace-Only Required Fields
+
+**Status:** Failed  
+**Defect:** BUG-004
+
+Checkout accepted whitespace-only values in the required customer fields.
+
+**Defect Report:** `Bug-Reports/BUG-004.md`
 
 ## 6. Defects Identified
 
@@ -143,13 +154,14 @@ These findings remain observations rather than confirmed defects because suffici
 
 ## 9. Phase 1 — Functional Testing Conclusion
 
-Phase 1 functional testing was completed with all **39 planned functional test cases executed**. A total of **36 test cases passed** and **3 failed**, resulting in a **92.3% pass rate** for the functional suite.
+Phase 1 functional testing was completed with all **39 planned functional test cases executed**. A total of **35 test cases passed** and **4 failed**, resulting in a **89.7% pass rate** for the functional suite.
 
-Three defects were documented during Phase 1:
+Four defects are linked to Phase 1 test cases:
 
 - **BUG-001** — Session expiration error handling
 - **BUG-002** — Dynamic Catalog duplicate products
 - **BUG-003** — Reset App State UI state inconsistency
+- **BUG-004** — Whitespace-only checkout fields accepted
 
 The Phase 1 results represent functional testing in Chrome only. Cross-browser, exploratory, and responsive compatibility results are documented separately below.
 
@@ -370,7 +382,7 @@ The results cover responsive web layouts at the listed viewport sizes and do not
 
 The four testing phases documented in this report have been completed:
 
-- **Phase 1 — Functional Testing:** 39 test cases executed; 36 passed and 3 failed; 92.3% pass rate.
+- **Phase 1 — Functional Testing:** 39 test cases executed; 35 passed and 4 failed; 89.7% pass rate.
 - **Phase 2 — Cross-Browser Testing:** 11 scenarios executed across Chrome, Edge, and Firefox, for 33 browser-level executions; 9 scenarios passed and 2 failed across all three browsers.
 - **Phase 3 — Exploratory Testing:** 7 checks completed; BUG-004 documented; one additional navigation observation remains unconfirmed.
 - **Phase 4 — Responsive Compatibility Testing:** 12 scenarios evaluated across desktop, tablet, and mobile viewports, for 36 viewport-level executions. BUG-006 and BUG-007 were documented for the login error-message clipping and mobile product-card spacing issues, respectively.

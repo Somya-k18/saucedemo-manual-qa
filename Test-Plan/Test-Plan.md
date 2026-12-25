@@ -174,24 +174,24 @@ The formal functional test suite contains **39 test cases** across six functiona
 | Authentication | 7 |
 | Products | 8 |
 | Cart | 7 |
-| Checkout | 7 |
+| Checkout | 8 |
 | Navigation & Session | 6 |
-| Dynamic Catalog | 4 |
+| Dynamic Catalog | 3 |
 | **Total** | **39** |
 
 The Phase 1 execution results were:
 
 | Result | Test Cases |
 |---|---:|
-| Passed | 36 |
-| Failed | 3 |
+| Passed | 35 |
+| Failed | 4 |
 | Blocked | 0 |
 | Not Executed | 0 |
 | **Total** | **39** |
 
-**Pass rate:** 92.3%
+**Pass rate:** 89.7%
 
-The three failed test cases were associated with BUG-001, BUG-002, and BUG-003.
+The four failed test cases were associated with BUG-001, BUG-002, BUG-003, and BUG-004.
 
 ### Phase 2 — Cross-Browser Testing
 
@@ -358,6 +358,7 @@ The project includes:
 - Cross-Browser Test Matrix
 - Responsive Compatibility Test Matrix
 - Exploratory Test Session Report
+- Requirements Traceability Matrix
 - Defect Reports
 - Defect Evidence
 - Project README
@@ -388,8 +389,8 @@ The following limitations apply:
 | BUG-003 | Navigation & Session | Reset App State leaves stale cart contents and product button state visible under the recorded conditions. | Medium | Medium |
 | BUG-004 | Checkout | Checkout accepts whitespace-only required fields, allowing order completion and receipt generation with blank-looking customer information. | High | Medium (Provisional) |
 | BUG-005 | Dynamic Catalog | Dynamic Catalog images are clipped in Lazy Load, Spinner, and Slider sections. | Medium | Medium |
-| BUG-006 | Login Validation / Responsive UI | Invalid-credentials error message is partially clipped on desktop and mobile viewports. | Medium | Medium |
-| BUG-007 | Product Catalog / Responsive UI | Excessive vertical spacing in mobile product cards pushes price and Add to Cart controls farther down the page. | Medium | Medium |
+| BUG-006 | Login Validation / Responsive UI | Invalid-credentials error message is partially clipped on desktop and mobile viewports. | Medium (Provisional) | Medium (Provisional) |
+| BUG-007 | Product Catalog / Responsive UI | Excessive vertical spacing in mobile product cards pushes price and Add to Cart controls farther down the page. | Medium (Provisional) | Medium (Provisional) |
 
 Severity and priority should be treated as project-level assessments and revised if further evidence changes the estimated impact or urgency.
 

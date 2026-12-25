@@ -47,8 +47,8 @@ Coverage included:
 
 | Result | Count |
 |---|---:|
-| Passed | 36 |
-| Failed | 3 |
+| Passed | 35 |
+| Failed | 4 |
 | Blocked | 0 |
 | Not executed | 0 |
 | Total | 39 |
@@ -89,6 +89,17 @@ Executed 12 scenarios across three viewport sizes, resulting in 36 viewport-leve
 | Tablet | 768 × 1024 |
 | Mobile | 390 × 844 |
 
+**Execution summary**
+
+| Viewport | Passed | Failed | Total |
+|---|---:|---:|---:|
+| Desktop | 9 | 3 | 12 |
+| Tablet | 10 | 2 | 12 |
+| Mobile | 7 | 5 | 12 |
+| **Total** | **26** | **10** | **36** |
+
+The mobile login layout result (RC-001) is still pending investigation and has no defect ID.
+
 Testing focused on layout behavior, visibility of interface elements, validation messages, product cards, and Dynamic Catalog presentation.
 
 The testing identified issues involving clipped content, excessive spacing, and image display, alongside observations requiring further investigation.
@@ -99,13 +110,13 @@ Seven defects were documented during the project.
 
 | Defect ID | Area | Summary | Severity |
 |---|---|---|---|
-| BUG-001 | Navigation & Session | Session expiration displays page-specific authentication errors | Medium |
-| BUG-002 | Dynamic Catalog | Duplicate products are generated while scrolling | Medium |
-| BUG-003 | Navigation & Session | Reset App State leaves stale interface state | Medium |
-| BUG-004 | Checkout | Whitespace-only required fields are accepted | High |
-| BUG-005 | Dynamic Catalog | Images are clipped within displayed areas | Medium |
-| BUG-006 | Authentication | Invalid-credentials error message is partially clipped | Medium (provisional) |
-| BUG-007 | Products | Excessive vertical spacing in mobile product cards | Medium (provisional) |
+| [BUG-001](Bug-Reports/BUG-001.md) | Navigation & Session | Session expiration displays page-specific authentication errors | Medium |
+| [BUG-002](Bug-Reports/BUG-002.md) | Dynamic Catalog | Duplicate products are generated while scrolling | Medium |
+| [BUG-003](Bug-Reports/BUG-003.md) | Navigation & Session | Reset App State leaves stale interface state | Medium |
+| [BUG-004](Bug-Reports/BUG-004.md) | Checkout | Whitespace-only required fields are accepted | High |
+| [BUG-005](Bug-Reports/BUG-005.md) | Dynamic Catalog | Images are clipped within displayed areas | Medium |
+| [BUG-006](Bug-Reports/BUG-006.md) | Authentication | Invalid-credentials error message is partially clipped | Medium (provisional) |
+| [BUG-007](Bug-Reports/BUG-007.md) | Products | Excessive vertical spacing in mobile product cards | Medium (provisional) |
 
 Severity and priority are documented in the individual defect reports. Provisional classifications remain subject to review against the project's impact criteria.
 
@@ -113,13 +124,15 @@ Severity and priority are documented in the individual defect reports. Provision
 
 The repository contains the following project artifacts:
 
-- **Test Plan** — testing objectives, scope, approach, environments, and coverage.
-- **Manual Test Cases** — predefined functional test cases and their execution details.
-- **Test Execution Report** — execution summaries and findings across the testing phases.
-- **Cross-Browser Test Matrix** — browser-specific test results.
-- **Responsive Compatibility Test Matrix** — viewport-specific test results.
-- **Defect Reports** — reproducible descriptions of identified defects.
-- **Evidence** — screenshots supporting defect reports and test observations.
+- **[Test Plan](Test-Plan/Test-Plan.md)** — testing objectives, scope, approach, environments, and coverage.
+- **[Manual Test Cases](Test-Cases/SauceDemo-Test-Cases.xlsx)** — predefined functional test cases and their execution details.
+- **[Test Execution Report](Test-Execution/Test-Execution-Report.md)** — execution summaries and findings across the testing phases.
+- **[Cross-Browser Test Matrix](Test-Cases/Cross-Browser-Test-Matrix.xlsx)** — browser-specific test results.
+- **[Responsive Compatibility Test Matrix](Test-Cases/Responsive-Compatibility-Test-Matrix.xlsx)** — viewport-specific test results.
+- **[Defect Reports](Bug-Reports)** — reproducible descriptions of identified defects.
+- **[Evidence](Evidence)** — screenshots supporting defect reports and test observations.
+- **[Exploratory Test Session Report](Test-Execution/Exploratory-Test-Session-Report.md)**: charter, checks and observations.
+- **[Requirements Traceability Matrix](Test-Cases/Requirements-Traceability-Matrix.xlsx)**: project-defined requirements mapped to tests, results and defects.
 
 See the repository folders for the corresponding files and supporting evidence.
 
